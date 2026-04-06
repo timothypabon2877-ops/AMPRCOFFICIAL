@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carros RC | Tienda Rápida</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #22d3ee;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --good: #34d399;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #020617, var(--bg));
+      color: var(--text);
+    }
+
+    header {
+      text-align: center;
+      padding: 2.5rem 1rem 1rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+    }
+
+    p.subtitle {
+      color: var(--muted);
+      margin-top: .5rem;
+    }
+
+    .catalogo {
+      width: min(1100px, 92%);
+      margin: 1.5rem auto 3rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #334155;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+      transition: transform .15s ease;
+    }
+
+    .card:hover { transform: translateY(-4px); }
+
+    .img {
+      height: 130px;
+      background: radial-gradient(circle at top right, #38bdf8, #0ea5e9, #1e293b);
+      display: grid;
+      place-items: center;
+      font-size: 2.1rem;
+    }
+
+    .content { padding: 1rem; }
+
+    .nombre {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .detalle {
+      color: var(--muted);
+      font-size: .92rem;
+      margin: .5rem 0 .8rem;
+      min-height: 40px;
+    }
+
+    .precio {
+      color: var(--good);
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    .badge {
+      background: rgba(34, 211, 238, .15);
+      color: var(--accent);
+      padding: .25rem .6rem;
+      border-radius: 999px;
+      font-size: .76rem;
+      margin-left: .4rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 1rem 1rem 2rem;
+      font-size: .85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏎️ Carros RC con Precios</h1>
+    <p class="subtitle">Modelos listos para velocidad, drifting y todo terreno.</p>
+  </header>
+
+  <main class="catalogo">
+    <article class="card">
+      <div class="img">⚡</div>
+      <div class="content">
+        <h2 class="nombre">Rayo X1 <span class="badge">On-Road</span></h2>
+        <p class="detalle">Escala 1:10, motor brushless, velocidad máxima de 60 km/h.</p>
+        <div class="precio">$3,499 MXN</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">🛻</div>
+      <div class="content">
+        <h2 class="nombre">Trail Beast 4x4 <span class="badge">Off-Road</span></h2>
+        <p class="detalle">Suspensión reforzada, llantas de alto agarre y resistencia al polvo.</p>
+        <div class="precio">$4,250 MXN</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">🔥</div>
+      <div class="content">
+        <h2 class="nombre">Drift Pro S <span class="badge">Drift</span></h2>
+        <p class="detalle">Control 2.4 GHz, chasis ligero y llantas especiales para derrape.</p>
+        <div class="precio">$2,899 MXN</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">🏁</div>
+      <div class="content">
+        <h2 class="nombre">Turbo Mini GT <span class="badge">Mini</span></h2>
+        <p class="detalle">Escala 1:16, ideal para interiores, batería recargable incluida.</p>
+        <div class="precio">$1,749 MXN</div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Precios de referencia en pesos mexicanos (MXN). Envío gratis en compras mayores a $3,000 MXN.
+  </footer>
+</body>
+</html>
